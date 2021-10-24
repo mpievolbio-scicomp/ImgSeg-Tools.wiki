@@ -17,6 +17,8 @@
 
 ### Sample images
 
+## Image Segmentation Process
+
 ## Adjustable Parameters
 
 ## Retraining with new data
