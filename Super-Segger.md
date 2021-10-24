@@ -16,6 +16,8 @@ The Super Segger package can be downloaded from Github https://github.com/wiggin
 After unpacking it, add the folder, including subfolders in MATLAB to the Path.
 ![Add Super Segger folders and subfolders to MATLAB Path](https://github.com/mpievolbio-scicomp/ImgSeg-Tools/blob/main/Screenshots/SuperSegger/SuperSeggerPath.png)
 
+Since MATLAB 2019b the Neural Network Toolbox is named Deep Learning Toolbox. The original Super Segger Github hasn't included his change. There is forked project, where the correction is already made https://github.com/mpievolbio-scicomp/SuperSegger or you can rename the package in intCheckForInstallLib.m
+![File to rename the Neural Network Toolbox](https://github.com/mpievolbio-scicomp/ImgSeg-Tools/blob/main/Screenshots/SuperSegger/MATLAB_DL_Toolbox.png)
 
 ## Documentation and Tutorials
 
