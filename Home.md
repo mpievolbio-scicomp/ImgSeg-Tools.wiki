@@ -1,4 +1,1 @@
-# Content
-
-## Tools
-Super Segger
+This Wiki provides information about different image segmentation tools.
