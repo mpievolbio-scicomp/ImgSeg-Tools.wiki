@@ -12,6 +12,10 @@
     * Parallel Computing Toolbox
 
 ## Installation
+The Super Segger package can be downloaded from Github https://github.com/wiggins-lab/SuperSegger/ as a .zip
+After unpacking it, add the folder, including subfolders in MATLAB to the Path.
+![Add Super Segger folders and subfolders to MATLAB Path](https://github.com/mpievolbio-scicomp/ImgSeg-Tools/blob/main/Screenshots/SuperSegger/SuperSeggerPath.png)
+
 
 ## Documentation and Tutorials
 
